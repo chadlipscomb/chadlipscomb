@@ -116,7 +116,7 @@ Most of the above lives in my homelab, where ideas get tested before they ever r
 **Latest pushes**
 
 <!-- latest:start -->
-- [**TalkSift**](https://github.com/chadlipscomb/TalkSift): [TalkSift 1.0.0](https://github.com/chadlipscomb/TalkSift/commit/695b549d11f634d53050084e125a8f06ab5686f6) · Dec 7, 2026
+- [**TalkSift**](https://github.com/chadlipscomb/TalkSift): [Draw the on-Mac and Claude diagram instead of relying on Mermaid](https://github.com/chadlipscomb/TalkSift/commit/eab0f56c8d63f10fdd36d43188a8f815682e2ba1) · Dec 10, 2026
 - [**CursorFocus**](https://github.com/chadlipscomb/CursorFocus): [App Store checklist, listing draft and privacy policy](https://github.com/chadlipscomb/CursorFocus/commit/8e5952bf55352de3cb9d160b63948a6b4a96fc2f) · Nov 7, 2026
 - [**SpeakerKeepAlive**](https://github.com/chadlipscomb/SpeakerKeepAlive): [Prepare for public release](https://github.com/chadlipscomb/SpeakerKeepAlive/commit/2473b3b3b9223cf396269404bea7cf013f4e454f) · Nov 15, 2026
 - [**ha-area-averages**](https://github.com/chadlipscomb/ha-area-averages): [Prepare for public release](https://github.com/chadlipscomb/ha-area-averages/commit/0f3c1947872a449f7dce4cef820c5eeadcd27388) · Oct 5, 2026
