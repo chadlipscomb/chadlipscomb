@@ -147,23 +147,24 @@ find the limit and find the time.
 
 - **National events:** 2017 Tire Rack SCCA Solo National Championships (D Street). Class win in Formula 500 at the 2016 Tire Rack Colorado Championship Tour. Trophied 3rd at the 2015 Colorado Championship Tour (C Street) and the 2010 Texas National Tour (B Street). 2nd in B Street at the 2014 Rocky Mountain Match Tour, co-driving a Corvette with four-time national champion Lane Borg.
 - **Nürburgring Nordschleife (2013):** ~20 laps of the Nordschleife in a Suzuki Swift (fully prepped racecar), MINI Cooper S, and a Mk4 Toyota Supra.
-- **40+ different cars in competition, with class wins in more than ten of them:** S2000s, Miatas, BRZ/FRS/GT86s, MR2s, M3s and RX-8s, a Nissan GT-R, a Formula 500, and a 1984 Celica. Many were owners' cars that I co-drove while coaching them.
+- **40+ different cars in competition:** S2000s, Miatas, BRZ/FRS/GT86s, MR2s, M3s and RX-8s, a Nissan GT-R, a Formula 500, and a 1984 Celica. Many were owners' cars that I co-drove while coaching them.
 - **Instructor and coach:** 400+ drivers instructed at autocross events, usually 3–10 per event, plus years of co-driving and coaching owners in their own cars in the RMSolo series.
 - **Supercar Experience Instructor:** Instructed amateur arrive-and-drive events for Ferrari F430s, Lamborghini Murcielago, and Lamborghini Gallardo. 
 - **Volunteer:** car-control instructor for new teen drivers at Tire Rack Street Survival (2017, 2018), instructor at the SCCA Continental Divide Region's Speed Train autocross school (2014), and an instructor at a BMW charity event for the Red Cross.
 
 ### Sim racing
 
-<table align="center">
-  <tr>
-    <td align="center" width="50%"><h2>24</h2>iRacing race wins<br/>(48 podiums)</td>
-    <td align="center" width="50%"><h2>25</h2>cars<br/>raced</td>
-  </tr>
-</table>
-
 - **2021 iRacing LMP2 Champion:** won 2021 Season 4 of the Ricmotech LMP2 series (Dallara P217), with race wins from pole at Suzuka, the Hungaroring and Spa.
-- **Across the field:** GT3, GTE and GTP cars, including the IMSA iRacing Series, plus open-wheel and spec series from the Skip Barber to the Formula Renault 3.5.
-
+- **Custom built simulator:**
+  - designed a "portable" aluminum extrusion 4080 profile sim rig
+  - Hard mounted triple 1440p monitors and VR
+  - Fanatec DD1 wheelbase and Podium pedals
+  - 2x 100W tactile transducers (bass shakers)
+  - High-end gaming PC (AMD 7800X and RTX 5080)
+  - Self-leveling and locking casters (upcycled from factory machinery)
+  - All connected to a power conditioner to isolate the electromagnetic interference
+  - Single power cable out, so the whole thing can be moved and ready to race in seconds. 
+  
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" alt="" width="100%" />
 </p>
